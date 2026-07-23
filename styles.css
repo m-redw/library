@@ -125,4 +125,20 @@ label {
 
 input {
   margin: 0 0 20px 0;
+  appearance: none;
+  border: 1px solid #ff0000;
+  border-radius: 2px;
+}
+
+input:user-invalid {
+  border-color: #ff0000;
+}
+
+input:user-valid {
+  border-color: #008000;
+}
+
+.error {
+  color: #ff0000;
+  font-size: 12px;
 }
