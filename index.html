@@ -20,14 +20,23 @@
     </button>
 
     <dialog id="add-book">
-      <form>
-        <label for="bookTitle">Title</label>
+      <form novalidate>
+        <label for="bookTitle">
+          Title
+          <span class="error">Enter a book title.</span>
+        </label>
         <input required type="text" id="bookTitle" name="bookTitle" />
 
-        <label for="bookAuthor">Author</label>
+        <label for="bookAuthor">
+          Author
+          <span class="error">Enter the book author.</span>
+        </label>
         <input required type="text" id="bookAuthor" name="bookAuthor" />
 
-        <label for="bookPages">Pages</label>
+        <label for="bookPages">
+          Pages
+          <span class="error">Enter page count.</span>
+        </label>
         <input required type="number" id="bookPages" name="bookPages" />
 
         <label for="bookRead">Read?</label>
